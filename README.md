@@ -22,4 +22,4 @@
 - precision: 0.964
 - recall: 0.970
 
-![labels](val_batch0_pred.jpg)
+![labels](val_batch1_labels.jpg)
