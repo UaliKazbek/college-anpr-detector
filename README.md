@@ -16,6 +16,9 @@
 - optimizer: AdamW
 - lr: 0.003
 
+## Weights
+weights - https://drive.google.com/drive/folders/1U0-6bhdVYqrYqSVclMe4BQqkwZloRmKe?usp=drive_link
+
 ## Results
 - mAP50: 0.989
 - mAP50-95: 0.749
